@@ -23,21 +23,20 @@
 ```
 
 </td>
-<td>
-<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMCIgaGVpZ2h0PSIzMDAiPgo8cmVjdCB5PSIwIiAgIHdpZHRoPSIxMCIgaGVpZ2h0PSIzNy41IiBmaWxsPSIjMmUzNDM2Ii8+CjxyZWN0IHk9IjM3LjUiIHdpZHRoPSIxMCIgaGVpZ2h0PSIzNy41IiBmaWxsPSIjY2MwMDAwIi8+CjxyZWN0IHk9Ijc1IiAgd2lkdGg9IjEwIiBoZWlnaHQ9IjM3LjUiIGZpbGw9IiM0ZTlhMDYiLz4KPHJlY3QgeT0iMTEyLjUiIHdpZHRoPSIxMCIgaGVpZ2h0PSIzNy41IiBmaWxsPSIjYzRhMDAwIi8+CjxyZWN0IHk9IjE1MCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjM3LjUiIGZpbGw9IiMzNDY1YTQiLz4KPHJlY3QgeT0iMTg3LjUiIHdpZHRoPSIxMCIgaGVpZ2h0PSIzNy41IiBmaWxsPSIjNzU1MDdiIi8+CjxyZWN0IHk9IjIyNSIgd2lkdGg9IjEwIiBoZWlnaHQ9IjM3LjUiIGZpbGw9IiMwNjk4OWEiLz4KPHJlY3QgeT0iMjYyLjUiIHdpZHRoPSIxMCIgaGVpZ2h0PSIzNy41IiBmaWxsPSIjZDNkN2NmIi8+Cjwvc3ZnPgo=" height="300">
-</td>
 <td valign="top">
 
-```
-nxe5@github
-------------------------------
-role        hardware + firmware engineer
-focus       ESP32 / Arduino, custom PCBs
-move        knight takes e5
-builds      ESP32_Modular_Macropad, iZod, Sonatino
-tools       VS Code, Fusion 360, AutoCAD, KiCad
-favorites   C, C++, Rust, TypeScript
-status      open source, by default
+```ansi
+[1m[38;5;80mnxe5[0m[38;5;240m@[0m[1m[38;5;80mgithub[0m [38;5;240m----------------------[0m
+[38;5;214mrole          [38;5;240m......................[0m [97mhardware + firmware engineer[0m
+[38;5;214mfocus         [38;5;240m......................[0m [97mESP32 / Arduino, custom PCBs[0m
+[38;5;214mmove          [38;5;240m...................................[0m [97mknight takes e5[0m
+
+[38;5;214mtools         [38;5;240m...............[0m [97mVS Code, Fusion 360, AutoCAD, KiCad[0m
+[38;5;214mfavorites     [38;5;240m..........................[0m [97mC, C++, Rust, TypeScript[0m
+
+[38;5;214mbuilds        [38;5;240m............[0m [97mESP32_Modular_Macropad, iZod, Sonatino[0m
+
+[38;5;214mstatus        [38;5;240m...........................[0m [97mopen source, by default[0m
 ```
 
 </td>
