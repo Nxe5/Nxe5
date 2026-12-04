@@ -18,6 +18,3 @@
             `"--......--"          
 ```
 
-if something here was useful to you
-
-<a href="https://www.buymeacoffee.com/nxe5"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-black.png" width="150"></a>
