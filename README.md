@@ -1,6 +1,6 @@
-```
-nxe5@github:~$ whoami
-```
+<table>
+<tr>
+<td valign="top">
 
 ```
          ,....,
@@ -22,14 +22,24 @@ nxe5@github:~$ whoami
     `"--......--"
 ```
 
-Knight takes e5.
+</td>
+<td valign="top">
 
-Hardware + firmware engineer. ESP32 / Arduino platforms, custom PCBs,
-enclosures, open source.
+```
+nxe5@github
+------------------------------
+role        hardware + firmware engineer
+focus       ESP32 / Arduino, custom PCBs
+move        knight takes e5
+builds      ESP32_Modular_Macropad, iZod, Sonatino
+tools       VS Code, Fusion 360, AutoCAD, KiCad
+favorites   C, C++, Rust, TypeScript
+status      open source, by default
+```
 
-  build       ESP32_Modular_Macropad · iZod · Sonatino
-  tools       VS Code · Fusion 360 · AutoCAD · KiCad
-  favorites   C · C++ · Rust · TypeScript
+</td>
+</tr>
+</table>
 
 if something here was useful to you
 
